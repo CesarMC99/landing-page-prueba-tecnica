@@ -1,0 +1,70 @@
+---
+import { FaCircleCheck } from 'react-icons/fa6'
+import GlareHover from '../externo/GlareHover'
+const {
+   title,
+   description,
+   price,
+   check1,
+   check2,
+   check3,
+   check4,
+   textButton,
+   isPro = false,
+} = Astro.props
+
+console.log(isPro)
+---
+
+<div
+   class=`flex flex-col gap-10 rounded-2xl p-8 shadow-lg ${isPro ? "bg-white" : "bg-blue-600 text-white"}`
+>
+   <div>
+      <h2 class="text-2xl font-medium">{title}</h2>
+      <p class=`text-lg  ${isPro ? "text-gray-600" : "text-white"}`>
+         {description}
+      </p>
+   </div>
+   <div class="flex items-end">
+      <p class="text-5xl font-semibold">${price}</p>
+      <span
+         class=`ml-2 text-lg font-medium ${isPro ? "text-gray-600" : "text-white"}`
+         >/month</span
+      >
+   </div>
+   <div class="flex flex-col gap-4 text-sm">
+      <div
+         class=`flex items-center gap-2 ${isPro ? "text-gray-600" : "text-white"}`
+      >
+         <FaCircleCheck className="text-xl" />
+         <p class=`${isPro ? "text-gray-600" : "text-white"} `>{check1}</p>
+      </div>
+      <div
+         class=`flex items-center gap-2 ${isPro ? "text-gray-600" : "text-white"}`
+      >
+         <FaCircleCheck className="text-xl" />
+         <p class=`${isPro ? "text-gray-600" : "text-white"} `>{check2}</p>
+      </div>
+      <div
+         class=`flex items-center gap-2 ${isPro ? "text-gray-600" : "text-white"}`
+      >
+         <FaCircleCheck className="text-xl" />
+         <p class=`${isPro ? "text-gray-600" : "text-white"} `>{check3}</p>
+      </div>
+      <div
+         class=`flex items-center gap-2 ${isPro ? "text-gray-600" : "text-white"}`
+      >
+         <FaCircleCheck className="text-xl" />
+         <p class=`${isPro ? "text-gray-600" : "text-white"} `>{check4}</p>
+      </div>
+   </div>
+   <GlareHover
+      className=`rounded-full border-none  px-5 py-4 text-lg font-medium  shadow-sm shadow-blue-600/60 ${isPro ? "bg-blue-600 text-white" : "bg-white text-black"}`
+      client:load
+      glareColor="#fff"
+      glareOpacity={0.3}
+      glareAngle={90}
+   >
+      {textButton}
+   </GlareHover>
+</div>

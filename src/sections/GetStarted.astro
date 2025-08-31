@@ -1,0 +1,28 @@
+---
+import GlareHover from '../externo/GlareHover'
+---
+
+<section class="flex flex-col items-center gap-10">
+   <div
+      class="flex w-full flex-col items-center gap-15 rounded-4xl bg-blue-700 py-20 shadow-lg shadow-blue-600/60"
+   >
+      <div class="mx-auto w-full max-w-4xl space-y-8 text-center text-white">
+         <h1 class="mx-auto max-w-2xl text-5xl font-semibold">
+            Start Building Your SaaS Success Today
+         </h1>
+         <p class="text-2xl">
+            Take your SaaS from zero to hero with our flexible and
+            conversion-focused template.
+         </p>
+      </div>
+      <GlareHover
+         className=`rounded-full border-none  px-5 py-3 text-lg font-medium  shadow-sm shadow-blue-600/60 bg-white w-fit`
+         client:load
+         glareColor="#fff"
+         glareOpacity={0.3}
+         glareAngle={90}
+      >
+         Get Started Today
+      </GlareHover>
+   </div>
+</section>

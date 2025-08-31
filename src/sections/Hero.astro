@@ -1,0 +1,141 @@
+---
+import GlareHover from '../externo/GlareHover'
+import LogoLoop from '../externo/LogoLoop'
+import { BiRightArrowAlt } from 'react-icons/bi'
+
+const techLogos = [
+   {
+      src: 'https://framerusercontent.com/images/KnAPQsXXhjTZ0YsHEct5QTugQ.png?scale-down-to=512',
+      alt: 'hgoa',
+      width: 128,
+      height: 128,
+   },
+   {
+      src: 'https://framerusercontent.com/images/M6ieiWsf24h6OykA5b71WzthM.png?scale-down-to=512',
+      alt: 'hgoa',
+      width: 128,
+      height: 128,
+   },
+   {
+      src: 'https://framerusercontent.com/images/jGutgQSGa9VJGVvFcVDc7DjvbQI.png?scale-down-to=512',
+      alt: 'hgoa',
+      width: 128,
+      height: 128,
+   },
+   {
+      src: 'https://framerusercontent.com/images/cMHtddg99ZaVxunXFXTwCT5A5CE.png?scale-down-to=512',
+      alt: 'hgoa',
+      width: 128,
+      height: 128,
+   },
+   {
+      src: 'https://framerusercontent.com/images/l3k9gNNzSg57KQSNYZWd47Cur0.png?scale-down-to=512',
+      alt: 'hgoa',
+      width: 128,
+      height: 128,
+   },
+]
+---
+
+<section>
+   <div class="relative h-screen overflow-hidden">
+      <!-- Fondo SVG -->
+      <div
+         class="absolute inset-0 scale-130 bg-[url('https://framerusercontent.com/images/VfkEna8iRjS9ZbXeCG1MRu3r0w.svg')] opacity-3"
+      >
+      </div>
+
+      <!-- Gradiente difuminado -->
+      <div
+         class="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(250,250,250,0)_10%,rgba(250,250,250,1)_70%)]"
+      >
+      </div>
+      <!-- Contenido del Hero -->
+      <div class="absolute top-64 flex w-full flex-col gap-11 bg-transparent">
+         <div
+            class="m-auto flex w-fit items-center gap-3 rounded-full bg-[#fafafa] p-1 shadow-md"
+         >
+            <!-- Avatares -->
+            <div class="flex -space-x-2">
+               <img
+                  class="h-8 w-8 rounded-full border border-black/30 bg-white object-cover p-[2px]"
+                  src="https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024"
+                  alt=""
+               />
+               <img
+                  class="h-8 w-8 rounded-full border border-black/30 bg-white object-cover p-[2px]"
+                  src="https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024"
+                  alt=""
+               />
+               <img
+                  class="h-8 w-8 rounded-full border border-black/30 bg-white object-cover p-[2px]"
+                  src="https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024"
+                  alt=""
+               />
+            </div>
+
+            <!-- Texto -->
+            <p class="text-lg">Join 3k+ members</p>
+
+            <!-- Botón -->
+            <GlareHover
+               className="rounded-full border-none bg-yellow-300 px-5 py-2 shadow-sm shadow-yellow-300/60"
+               client:load
+               glareColor="#fff"
+               glareOpacity={0.3}
+               glareAngle={90}
+            >
+               <div class="flex items-center gap-1">
+                  Join Waitlist
+                  <BiRightArrowAlt className="size-4" />
+               </div>
+            </GlareHover>
+         </div>
+
+         <div class="mx-auto max-w-4xl space-y-8 text-center">
+            <h1 class="text-7xl font-semibold">
+               A Simple Template for Your SaaS Success
+            </h1>
+            <p class="text-2xl">
+               Ready-made sections, interactive layouts, and modern design—all
+               in one template to elevate your SaaS landing page.
+            </p>
+         </div>
+
+         <div class="mx-auto flex gap-7">
+            <GlareHover
+               className="rounded-full border-none bg-blue-600 px-6 py-3 text-lg font-medium text-white shadow-sm shadow-blue-600/60"
+               client:load
+               glareColor="#fff"
+               glareOpacity={0.3}
+               glareAngle={90}
+            >
+               Buy Template
+            </GlareHover>
+            <GlareHover
+               className="shadow-blac/60 rounded-full border-none px-6 py-3 text-lg font-medium text-black shadow-sm"
+               client:load
+               glareColor="#fff"
+               glareOpacity={0.3}
+               glareAngle={90}
+            >
+               See Solution
+            </GlareHover>
+         </div>
+
+         <div class="relative mx-auto mt-5 w-full max-w-4xl overflow-hidden">
+            <LogoLoop
+               client:load
+               direction="left"
+               logos={techLogos}
+               logoHeight={42}
+               gap={60}
+               speed={80}
+               pauseOnHover={false}
+               fadeOut
+               fadeOutColor="#fff"
+            />
+         </div>
+      </div>
+   </div>
+</section>

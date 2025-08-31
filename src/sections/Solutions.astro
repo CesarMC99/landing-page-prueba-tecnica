@@ -1,0 +1,229 @@
+---
+import CardSolution from '../components/CardSolution.astro'
+import { HiClock } from 'react-icons/hi2'
+import Grafica from '../components/Grafica.astro'
+import { BiUpArrowAlt } from 'react-icons/bi'
+---
+
+<section class="flex flex-col items-center gap-10">
+   <div
+      class="w-fit rounded-full bg-black px-4 py-2 text-lg font-medium text-white"
+   >
+      Solution
+   </div>
+   <div class="flex flex-col items-center justify-center gap-3">
+      <h1 class="text-5xl font-semibold">A Template Built to Convert</h1>
+      <p class="text-2xl">
+         Designed to guide users through your key offerings while showcasing
+         your product’s value.
+      </p>
+   </div>
+
+   <div class="grid grid-cols-3 grid-rows-2 gap-5">
+      <div class="">
+         <!-- SOLUTION 1 -->
+         <CardSolution
+            title=" Write & Schedule with Ease"
+            description="Effortlessly create and organize content, perfect for blogs, landing pages, and more."
+         >
+            <div class="relative h-[300px] max-h-120 overflow-hidden">
+               <div
+                  class="absolute inset-0 bg-[url('https://framerusercontent.com/images/c0EZxtMucSR6UOSZk2TBnWsqr4.svg')] opacity-3"
+               >
+               </div>
+               <div
+                  class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0)_0%,rgba(255,255,255,0.95)_80%,rgba(255,255,255,1)_100%)]"
+               >
+               </div>
+
+               <div
+                  class="absolute top-1/2 left-1/2 flex w-full max-w-[80%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg"
+                  style="transform: translate(-50%, -50%);"
+               >
+                  <img
+                     src="https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024"
+                     alt=""
+                     class="h-6 w-6 rounded-full object-cover"
+                  />
+                  <dir class="h-[18px] w-[80%] rounded-full bg-gray-200/50"
+                  ></dir>
+                  <dir class="h-[18px] w-[50%] rounded-full bg-gray-200/50"
+                  ></dir>
+                  <dir class="h-[18px] w-[60%] rounded-full bg-gray-200/50"
+                  ></dir>
+
+                  <div
+                     class="mt-10 flex w-fit items-center justify-center gap-2 rounded-full bg-blue-600 px-4 py-2 text-white"
+                  >
+                     <HiClock className="size-5" />
+                     <p class="">Schedule</p>
+                  </div>
+               </div>
+            </div>
+         </CardSolution>
+      </div>
+      <div class="col-span-2">
+         <CardSolution
+            title="Data-Driven Decisions"
+            description="Track performance metrics instantly to optimize content and strategy."
+         >
+            <div class="flex flex-col gap-4">
+               <div class="flex justify-between">
+                  <p class="font-semibold">Views 24 hours</p>
+                  <div class="flex items-center gap-2">
+                     <p
+                        class="flex items-center rounded-lg bg-blue-200 px-2 py-1 font-semibold text-blue-700"
+                     >
+                        <BiUpArrowAlt />
+                        100%
+                     </p>
+                     <p class="font-semibold text-gray-600">vs last month</p>
+                  </div>
+               </div>
+               <div>
+                  <p class="text-4xl font-bold text-blue-600">100K</p>
+               </div>
+
+               <div class="flex gap-2 font-bold text-gray-300">
+                  <div class="flex flex-col items-end gap-3">
+                     <p>100k</p>
+                     <p>50k</p>
+                     <p>0</p>
+                  </div>
+                  <div class="relative flex w-full flex-col gap-3">
+                     <p>
+                        ------------------------------------------------------------------------------------------------------------
+                     </p>
+                     <p>
+                        ------------------------------------------------------------------------------------------------------------
+                     </p>
+                     <p>
+                        ------------------------------------------------------------------------------------------------------------
+                     </p>
+
+                     <div class="absolute inset-0">
+                        <Grafica />
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </CardSolution>
+      </div>
+      <div class="row-start-2">
+         <!-- SOLUTION 2 -->
+         <CardSolution
+            title="Publish Anywhere"
+            description="Share content across multiple platforms like LinkedIn, your blog, or newsletters, no extra setup."
+         >
+            <div class="relative h-[300px] max-h-120 overflow-hidden">
+               <div
+                  class="absolute inset-0 bg-[url('https://framerusercontent.com/images/c0EZxtMucSR6UOSZk2TBnWsqr4.svg')] opacity-3"
+               >
+               </div>
+               <div
+                  class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0)_0%,rgba(255,255,255,0.95)_80%,rgba(255,255,255,1)_100%)]"
+               >
+               </div>
+
+               <div
+                  class="absolute top-1/2 left-1/2 flex w-full max-w-[70%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg"
+                  style="transform: translate(-50%, -50%);"
+               >
+                  <div class="flex justify-between gap-2">
+                     <img
+                        src="https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024"
+                        alt=""
+                        class="h-6 w-10 rounded-full object-cover"
+                     />
+                     <div class="">
+                        <h2 class="text-lg font-bold">Bilguun</h2>
+                        <p>Share a recent learning with your followers.</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </CardSolution>
+      </div>
+      <div class="row-start-2">
+         <!-- SOLUTION 3 -->
+         <CardSolution
+            title="Get Smarter Content Suggestions"
+            description="Leverage AI tools to get personalized recommendations for improving your site."
+         >
+            <div class="relative h-[300px] max-h-120 overflow-hidden">
+               <div
+                  class="absolute inset-0 bg-[url('https://framerusercontent.com/images/c0EZxtMucSR6UOSZk2TBnWsqr4.svg')] opacity-3"
+               >
+               </div>
+               <div
+                  class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0)_0%,rgba(255,255,255,0.95)_80%,rgba(255,255,255,1)_100%)]"
+               >
+               </div>
+
+               <div
+                  class="absolute top-1/2 left-1/2 flex w-full max-w-[70%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg"
+                  style="transform: translate(-50%, -50%);"
+               >
+                  <div class="flex justify-center gap-2">
+                     <img
+                        src="https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024"
+                        alt=""
+                        class="h-6 w-10 rounded-full object-cover"
+                     />
+                     <div class="">
+                        <h2 class="text-lg font-bold">Bilguun</h2>
+                        <p>Share a recent learning with your followers.</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </CardSolution>
+      </div>
+      <div class="row-start-2">
+         <!-- SOLUTION 4 -->
+         <CardSolution
+            title="Gather Instant User Insights"
+            description="Collect and analyze user feedback directly on your site with built-in tools."
+         >
+            <div class="relative h-[300px] max-h-120 overflow-hidden">
+               <div
+                  class="absolute inset-0 bg-[url('https://framerusercontent.com/images/c0EZxtMucSR6UOSZk2TBnWsqr4.svg')] opacity-3"
+               >
+               </div>
+               <div
+                  class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0)_0%,rgba(255,255,255,0.95)_80%,rgba(255,255,255,1)_100%)]"
+               >
+               </div>
+               <div
+                  class="absolute top-1/2 left-1/2 flex w-full max-w-[70%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg"
+                  style="transform: translate(-50%, -50%);"
+               >
+                  <div class="flex gap-2">
+                     <img
+                        src="https://framerusercontent.com/images/IDTeec6qhKFDMc32pxIwKSIlHF0.jpg?scale-down-to=1024"
+                        alt=""
+                        class="h-6 w-6 rounded-full object-cover"
+                     />
+                     <div class="">
+                        <h2 class="text-lg font-bold">Katy</h2>
+                        <p>This is awesome!!!</p>
+                     </div>
+                  </div>
+
+                  <div class="flex gap-2">
+                     <img
+                        src="https://framerusercontent.com/images/d4SpmpLmhUfMZkWsTOukrdAmhg.jpg?scale-down-to=1024"
+                        alt=""
+                        class="h-6 w-10 rounded-full object-cover"
+                     />
+                     <div class="">
+                        <h2 class="text-lg font-bold">Taylor</h2>
+                        <p>Tomorrow's going to be awesome day!!!</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </CardSolution>
+      </div>
+   </div>
+</section>

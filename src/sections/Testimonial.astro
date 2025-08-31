@@ -1,0 +1,78 @@
+---
+import { Marquee } from '../externo/Marquee'
+import CardTestimonial from '../components/CardTestimonial.astro'
+
+const reviews = [
+   {
+      name: 'Sarah K.',
+      username: '@sarah_k_designs',
+      body: '“This template saved us so much time! The design is sleek, and it’s super easy to customize.”',
+      img: 'https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024',
+   },
+   {
+      name: 'Elena S.',
+      username: '@elena_smith',
+      body: '“The interactive features are top-notch. It helped us boost engagement on our landing page instantly.”',
+      img: 'https://framerusercontent.com/images/TYtVe4EMcwbyAafKnDvxzxuGBU.jpg?scale-down-to=1024',
+   },
+   {
+      name: 'Mike D.',
+      username: '@mikedevstudio',
+      body: '“As a startup, we needed something simple yet professional. This template delivered beyond our expectations!”',
+      img: 'https://framerusercontent.com/images/8jpvtN1LhtGTLfO40jCfOWkYilI.jpg?scale-down-to=1024',
+   },
+]
+
+const firstRow = reviews.slice(0, 3)
+const secondRow = reviews.slice(0, 3)
+---
+
+<section class="flex flex-col items-center gap-10">
+   <div
+      class="w-fit rounded-full bg-black px-4 py-2 text-lg font-medium text-white"
+   >
+      Testimonial
+   </div>
+   <div class="flex flex-col items-center justify-center gap-3">
+      <h1 class="text-6xl font-semibold">Trusted by Growing SaaS Brands</h1>
+      <p class="text-2xl">Proven results from companies using this template.</p>
+   </div>
+
+   <div class="relative grid h-screen w-[80%] grid-cols-3">
+      <Marquee
+         reverse
+         vertical
+         className="[--duration:10s]"
+      >
+         {firstRow.map((review) => <CardTestimonial {...review} />)}
+      </Marquee>
+      <Marquee
+         vertical
+         className="[--duration:10s]"
+      >
+         {
+            secondRow.map((review) => (
+               <CardTestimonial
+                  key={review.username}
+                  {...review}
+               />
+            ))
+         }
+      </Marquee>
+      <Marquee
+         reverse
+         vertical
+         className="[--duration:10s]"
+      >
+         {firstRow.reverse().map((review) => <CardTestimonial {...review} />)}
+      </Marquee>
+      <div
+         class="pointer-events-none absolute inset-x-0 top-0 h-1/4 bg-gradient-to-b from-[#fafafa] to-transparent"
+      >
+      </div>
+      <div
+         class="pointer-events-none absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-[#fafafa] to-transparent"
+      >
+      </div>
+   </div>
+</section>

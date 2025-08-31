@@ -1,0 +1,40 @@
+---
+import CardPricing from '../components/CardPricing.astro'
+import GlareHover from '../externo/GlareHover'
+---
+
+<section class="flex flex-col items-center gap-10">
+   <div
+      class="w-fit rounded-full bg-black px-4 py-2 text-lg font-medium text-white"
+   >
+      Pricing
+   </div>
+   <div class="flex flex-col items-center justify-center gap-3">
+      <h1 class="text-5xl font-semibold">Simple Plans for Every Need</h1>
+      <p class="text-2xl">Start small or go all-in—there’s a plan for you.</p>
+   </div>
+
+   <div class="flex w-[60%] gap-8">
+      <CardPricing
+         title="Essential"
+         description="Ideal for individuals and small teams looking for simple, powerful tools."
+         price="29"
+         check1="Up to 10 Pages"
+         check2="Basic Customization Options"
+         check3="Core Analytics Tools"
+         check4="Email Support"
+         textButton="Get Starter"
+         isPro={true}
+      />
+      <CardPricing
+         title="Pro"
+         description="Ideal for individuals and small teams looking for simple, powerful tools."
+         price="79"
+         check1="Unlimited Pages"
+         check2="Full Customization & Branding"
+         check3="Advanced Analytics & A/B Testing"
+         check4="Priority Email Support"
+         textButton="Go Pro"
+      />
+   </div>
+</section>
