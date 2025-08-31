@@ -3,18 +3,25 @@ import CardPricing from '../components/CardPricing.astro'
 import GlareHover from '../externo/GlareHover'
 ---
 
-<section class="flex flex-col items-center gap-10">
+<section
+   id="pricing"
+   class="flex flex-col items-center gap-10"
+>
    <div
-      class="w-fit rounded-full bg-black px-4 py-2 text-lg font-medium text-white"
+      class="rounded-full bg-black px-4 py-2 font-medium text-white xl:w-fit xl:text-lg"
    >
       Pricing
    </div>
    <div class="flex flex-col items-center justify-center gap-3">
-      <h1 class="text-5xl font-semibold">Simple Plans for Every Need</h1>
-      <p class="text-2xl">Start small or go all-in—there’s a plan for you.</p>
+      <h1 class="text-center text-3xl font-semibold xl:text-5xl">
+         Simple Plans for Every Need
+      </h1>
+      <p class="text-center text-xl xl:text-2xl">
+         Start small or go all-in—there’s a plan for you.
+      </p>
    </div>
 
-   <div class="flex w-[60%] gap-8">
+   <div class="flex w-full flex-col gap-8 lg:flex-row xl:w-[60%]">
       <CardPricing
          title="Essential"
          description="Ideal for individuals and small teams looking for simple, powerful tools."

@@ -29,43 +29,59 @@ const secondRow = reviews.slice(0, 3)
 
 <section class="flex flex-col items-center gap-10">
    <div
-      class="w-fit rounded-full bg-black px-4 py-2 text-lg font-medium text-white"
+      class="rounded-full bg-black px-4 py-2 font-medium text-white xl:w-fit xl:text-lg"
    >
       Testimonial
    </div>
    <div class="flex flex-col items-center justify-center gap-3">
-      <h1 class="text-6xl font-semibold">Trusted by Growing SaaS Brands</h1>
-      <p class="text-2xl">Proven results from companies using this template.</p>
+      <h1 class="text-center text-3xl font-semibold xl:text-5xl">
+         Trusted by Growing SaaS Brands
+      </h1>
+      <p class="text-center text-xl xl:text-2xl">
+         Proven results from companies using this template.
+      </p>
    </div>
 
-   <div class="relative grid h-screen w-[80%] grid-cols-3">
-      <Marquee
-         reverse
-         vertical
-         className="[--duration:10s]"
-      >
-         {firstRow.map((review) => <CardTestimonial {...review} />)}
-      </Marquee>
-      <Marquee
-         vertical
-         className="[--duration:10s]"
-      >
-         {
-            secondRow.map((review) => (
-               <CardTestimonial
-                  key={review.username}
-                  {...review}
-               />
-            ))
-         }
-      </Marquee>
-      <Marquee
-         reverse
-         vertical
-         className="[--duration:10s]"
-      >
-         {firstRow.reverse().map((review) => <CardTestimonial {...review} />)}
-      </Marquee>
+   <div
+      class="relative grid h-screen w-[80%] overflow-hidden sm:w-[60%] lg:w-[90%] lg:grid-cols-2 lg:gap-30 xl:w-[80%] xl:grid-cols-3 xl:gap-2"
+   >
+      <div class="">
+         <Marquee
+            reverse
+            vertical
+            className="[--duration:10s]"
+         >
+            {firstRow.map((review) => <CardTestimonial {...review} />)}
+         </Marquee>
+      </div>
+      <div class="hidden xl:block">
+         <Marquee
+            vertical
+            className="[--duration:10s]"
+         >
+            {
+               secondRow.map((review) => (
+                  <CardTestimonial
+                     key={review.username}
+                     {...review}
+                  />
+               ))
+            }
+         </Marquee>
+      </div>
+      <div class="hidden lg:block">
+         <Marquee
+            reverse
+            vertical
+            className="[--duration:10s]"
+         >
+            {
+               firstRow
+                  .reverse()
+                  .map((review) => <CardTestimonial {...review} />)
+            }
+         </Marquee>
+      </div>
       <div
          class="pointer-events-none absolute inset-x-0 top-0 h-1/4 bg-gradient-to-b from-[#fafafa] to-transparent"
       >

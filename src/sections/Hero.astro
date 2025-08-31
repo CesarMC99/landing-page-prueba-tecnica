@@ -35,13 +35,25 @@ const techLogos = [
       height: 128,
    },
 ]
+
+const photos = [
+   {
+      image: 'https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024',
+   },
+   {
+      image: 'https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024',
+   },
+   {
+      image: 'https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024',
+   },
+]
 ---
 
 <section>
    <div class="relative h-screen overflow-hidden">
       <!-- Fondo SVG -->
       <div
-         class="absolute inset-0 scale-130 bg-[url('https://framerusercontent.com/images/VfkEna8iRjS9ZbXeCG1MRu3r0w.svg')] opacity-3"
+         class="absolute inset-0 bg-[url('https://framerusercontent.com/images/VfkEna8iRjS9ZbXeCG1MRu3r0w.svg')] opacity-3 lg:scale-130"
       >
       </div>
 
@@ -51,31 +63,27 @@ const techLogos = [
       >
       </div>
       <!-- Contenido del Hero -->
-      <div class="absolute top-64 flex w-full flex-col gap-11 bg-transparent">
+      <div
+         class="absolute top-30 flex w-full flex-col gap-11 bg-transparent lg:top-45 xl:top-64"
+      >
          <div
             class="m-auto flex w-fit items-center gap-3 rounded-full bg-[#fafafa] p-1 shadow-md"
          >
             <!-- Avatares -->
             <div class="flex -space-x-2">
-               <img
-                  class="h-8 w-8 rounded-full border border-black/30 bg-white object-cover p-[2px]"
-                  src="https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024"
-                  alt=""
-               />
-               <img
-                  class="h-8 w-8 rounded-full border border-black/30 bg-white object-cover p-[2px]"
-                  src="https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024"
-                  alt=""
-               />
-               <img
-                  class="h-8 w-8 rounded-full border border-black/30 bg-white object-cover p-[2px]"
-                  src="https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024"
-                  alt=""
-               />
+               {
+                  photos.map((photo) => (
+                     <img
+                        class="h-6 w-6 rounded-full border border-black/30 bg-white object-cover p-[2px] xl:h-8 xl:w-8"
+                        src={photo.image}
+                        alt=""
+                     />
+                  ))
+               }
             </div>
 
             <!-- Texto -->
-            <p class="text-lg">Join 3k+ members</p>
+            <p class="lg:text-lg">Join 3k+ members</p>
 
             <!-- Botón -->
             <GlareHover
@@ -85,18 +93,22 @@ const techLogos = [
                glareOpacity={0.3}
                glareAngle={90}
             >
-               <div class="flex items-center gap-1">
+               <div class="flex items-center gap-1 text-sm">
                   Join Waitlist
                   <BiRightArrowAlt className="size-4" />
                </div>
             </GlareHover>
          </div>
 
-         <div class="mx-auto max-w-4xl space-y-8 text-center">
-            <h1 class="text-7xl font-semibold">
+         <div class="mx-auto w-full space-y-8 text-center lg:max-w-4xl">
+            <h1
+               class="scale-110 px-10 text-4xl font-semibold sm:px-22 lg:scale-none lg:px-15 lg:text-6xl xl:px-0 xl:text-7xl"
+            >
                A Simple Template for Your SaaS Success
             </h1>
-            <p class="text-2xl">
+            <p
+               class="px-2 text-lg leading-6 font-medium text-gray-700 lg:text-2xl lg:leading-none"
+            >
                Ready-made sections, interactive layouts, and modern design—all
                in one template to elevate your SaaS landing page.
             </p>
@@ -104,7 +116,7 @@ const techLogos = [
 
          <div class="mx-auto flex gap-7">
             <GlareHover
-               className="rounded-full border-none bg-blue-600 px-6 py-3 text-lg font-medium text-white shadow-sm shadow-blue-600/60"
+               className="rounded-full border-none bg-blue-600 px-6 py-3 font-medium text-white shadow-sm shadow-blue-600/60 lg:text-lg"
                client:load
                glareColor="#fff"
                glareOpacity={0.3}
@@ -113,7 +125,7 @@ const techLogos = [
                Buy Template
             </GlareHover>
             <GlareHover
-               className="shadow-blac/60 rounded-full border-none px-6 py-3 text-lg font-medium text-black shadow-sm"
+               className="shadow-blac/60 rounded-full border-none px-6 py-3 text-base font-medium text-black shadow-sm lg:text-lg"
                client:load
                glareColor="#fff"
                glareOpacity={0.3}
@@ -123,12 +135,14 @@ const techLogos = [
             </GlareHover>
          </div>
 
-         <div class="relative mx-auto mt-5 w-full max-w-4xl overflow-hidden">
+         <div
+            class="relative mx-auto mt-5 w-full max-w-4xl overflow-hidden text-base"
+         >
             <LogoLoop
                client:load
                direction="left"
                logos={techLogos}
-               logoHeight={42}
+               logoHeight={40}
                gap={60}
                speed={80}
                pauseOnHover={false}

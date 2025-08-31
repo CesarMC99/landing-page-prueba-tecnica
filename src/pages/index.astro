@@ -18,14 +18,18 @@ import Footer from '../sections/Footer.astro'
       <Hero />
    </header>
    <div class="mb-8 flex flex-col gap-28">
-      <main class="mx-auto flex w-full max-w-[65%] flex-col gap-28">
+      <main
+         class="mx-auto flex max-w-[95%] flex-col gap-28 lg:max-w-[85%] xl:w-full xl:max-w-[65%]"
+      >
          <Content />
          <Solutions />
          <Testimonial />
          <FAQ />
          <Pricing />
       </main>
-      <footer class="mx-auto flex w-full max-w-[85%] flex-col gap-28">
+      <footer
+         class="mx-auto flex w-full max-w-[95%] flex-col gap-28 xl:max-w-[85%]"
+      >
          <GetStarted />
          <Footer />
       </footer>

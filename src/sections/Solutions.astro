@@ -5,30 +5,39 @@ import Grafica from '../components/Grafica.astro'
 import { BiUpArrowAlt } from 'react-icons/bi'
 ---
 
-<section class="flex flex-col items-center gap-10">
+<section
+   id="solution"
+   class="flex flex-col items-center gap-10"
+>
    <div
-      class="w-fit rounded-full bg-black px-4 py-2 text-lg font-medium text-white"
+      class="rounded-full bg-black px-4 py-2 font-medium text-white xl:w-fit xl:text-lg"
    >
       Solution
    </div>
    <div class="flex flex-col items-center justify-center gap-3">
-      <h1 class="text-5xl font-semibold">A Template Built to Convert</h1>
-      <p class="text-2xl">
+      <h1 class="text-3xl font-semibold xl:text-5xl">
+         A Template Built to Convert
+      </h1>
+      <p class="text-center text-xl xl:text-2xl">
          Designed to guide users through your key offerings while showcasing
          your product’s value.
       </p>
    </div>
 
-   <div class="grid grid-cols-3 grid-rows-2 gap-5">
-      <div class="">
+   <div
+      class="grid w-full grid-cols-1 gap-5 lg:grid-cols-2 lg:grid-rows-3 xl:grid-cols-3 xl:grid-rows-2"
+   >
+      <div class="row-start-2 xl:row-start-1">
          <!-- SOLUTION 1 -->
          <CardSolution
             title=" Write & Schedule with Ease"
             description="Effortlessly create and organize content, perfect for blogs, landing pages, and more."
          >
-            <div class="relative h-[300px] max-h-120 overflow-hidden">
+            <div
+               class="relative h-[300px] sm:h-[500px] lg:h-[300px] xl:overflow-hidden"
+            >
                <div
-                  class="absolute inset-0 bg-[url('https://framerusercontent.com/images/c0EZxtMucSR6UOSZk2TBnWsqr4.svg')] opacity-3"
+                  class="absolute inset-0 bg-[url('https://framerusercontent.com/images/c0EZxtMucSR6UOSZk2TBnWsqr4.svg')] opacity-9"
                >
                </div>
                <div
@@ -37,7 +46,7 @@ import { BiUpArrowAlt } from 'react-icons/bi'
                </div>
 
                <div
-                  class="absolute top-1/2 left-1/2 flex w-full max-w-[80%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg"
+                  class="absolute top-1/2 left-1/2 flex w-full max-w-[90%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg sm:max-w-[50%] lg:max-w-[80%] xl:max-w-[80%]"
                   style="transform: translate(-50%, -50%);"
                >
                   <img
@@ -62,12 +71,12 @@ import { BiUpArrowAlt } from 'react-icons/bi'
             </div>
          </CardSolution>
       </div>
-      <div class="col-span-2">
+      <div class="row-start-1 lg:col-span-2">
          <CardSolution
             title="Data-Driven Decisions"
             description="Track performance metrics instantly to optimize content and strategy."
          >
-            <div class="flex flex-col gap-4">
+            <div class="flex flex-col gap-4 lg:gap-8">
                <div class="flex justify-between">
                   <p class="font-semibold">Views 24 hours</p>
                   <div class="flex items-center gap-2">
@@ -84,24 +93,65 @@ import { BiUpArrowAlt } from 'react-icons/bi'
                   <p class="text-4xl font-bold text-blue-600">100K</p>
                </div>
 
-               <div class="flex gap-2 font-bold text-gray-300">
-                  <div class="flex flex-col items-end gap-3">
+               <div class="flex gap-7 font-bold text-gray-300 sm:mb-10 lg:mb-0">
+                  <div class="flex flex-col items-end gap-3 text-sm">
                      <p>100k</p>
                      <p>50k</p>
                      <p>0</p>
                   </div>
-                  <div class="relative flex w-full flex-col gap-3">
-                     <p>
-                        ------------------------------------------------------------------------------------------------------------
-                     </p>
-                     <p>
-                        ------------------------------------------------------------------------------------------------------------
-                     </p>
-                     <p>
-                        ------------------------------------------------------------------------------------------------------------
-                     </p>
+                  <div
+                     class="relative flex w-full flex-col gap-3 overflow-hidden"
+                  >
+                     <div class="hidden xl:flex xl:flex-col xl:gap-3">
+                        <p class="self-end">
+                           ----------------------------------------------------------------------------------------------------------
+                        </p>
+                        <p class="self-end">
+                           ----------------------------------------------------------------------------------------------------------
+                        </p>
+                        <p class="self-end">
+                           ----------------------------------------------------------------------------------------------------------
+                        </p>
+                     </div>
+                     <div class="flex flex-col sm:hidden">
+                        <p class="self-end">
+                           ------------------------------------------
+                        </p>
+                        <p class="self-end">
+                           ------------------------------------------
+                        </p>
+                        <p class="self-end">
+                           ------------------------------------------
+                        </p>
+                     </div>
 
-                     <div class="absolute inset-0">
+                     <div class="hidden sm:flex sm:flex-col sm:gap-2 lg:hidden">
+                        <p class="self-end">
+                           ---------------------------------------------------------------------------------------------
+                        </p>
+                        <p class="self-end">
+                           ---------------------------------------------------------------------------------------------
+                        </p>
+                        <p class="self-end">
+                           ---------------------------------------------------------------------------------------------
+                        </p>
+                     </div>
+
+                     <div class="hidden lg:flex lg:flex-col lg:gap-2 xl:hidden">
+                        <p class="self-end">
+                           -------------------------------------------------------------------------------------------------------------------
+                        </p>
+                        <p class="self-end">
+                           -------------------------------------------------------------------------------------------------------------------
+                        </p>
+                        <p class="self-end">
+                           -------------------------------------------------------------------------------------------------------------------
+                        </p>
+                     </div>
+
+                     <div
+                        class="absolute left-[-150px] scale-45 self-baseline sm:left-0 sm:scale-none xl:inset-0 xl:scale-none"
+                     >
                         <Grafica />
                      </div>
                   </div>
@@ -109,13 +159,15 @@ import { BiUpArrowAlt } from 'react-icons/bi'
             </div>
          </CardSolution>
       </div>
-      <div class="row-start-2">
+      <div class="xl:row-start-2">
          <!-- SOLUTION 2 -->
          <CardSolution
             title="Publish Anywhere"
             description="Share content across multiple platforms like LinkedIn, your blog, or newsletters, no extra setup."
          >
-            <div class="relative h-[300px] max-h-120 overflow-hidden">
+            <div
+               class="relative h-[300px] overflow-hidden sm:h-[500px] lg:h-[300px]"
+            >
                <div
                   class="absolute inset-0 bg-[url('https://framerusercontent.com/images/c0EZxtMucSR6UOSZk2TBnWsqr4.svg')] opacity-3"
                >
@@ -124,33 +176,30 @@ import { BiUpArrowAlt } from 'react-icons/bi'
                   class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0)_0%,rgba(255,255,255,0.95)_80%,rgba(255,255,255,1)_100%)]"
                >
                </div>
-
                <div
-                  class="absolute top-1/2 left-1/2 flex w-full max-w-[70%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg"
+                  class="absolute top-1/2 left-1/2 flex w-full max-w-[20%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg shadow-blue-200 sm:max-w-[12%] lg:max-w-[20%] xl:max-w-[30%]"
                   style="transform: translate(-50%, -50%);"
                >
-                  <div class="flex justify-between gap-2">
+                  <div class="flex justify-center gap-2">
                      <img
-                        src="https://framerusercontent.com/images/uMT9YSytwNhNKnHFnrMToRcSCI.jpg?scale-down-to=1024"
+                        src="https://framerusercontent.com/images/gqefi7pLLNipPKP6TIWXO9QGazE.png"
                         alt=""
-                        class="h-6 w-10 rounded-full object-cover"
+                        class="scale-140 sm:scale-none"
                      />
-                     <div class="">
-                        <h2 class="text-lg font-bold">Bilguun</h2>
-                        <p>Share a recent learning with your followers.</p>
-                     </div>
                   </div>
                </div>
             </div>
          </CardSolution>
       </div>
-      <div class="row-start-2">
+      <div class="xl:row-start-2">
          <!-- SOLUTION 3 -->
          <CardSolution
             title="Get Smarter Content Suggestions"
             description="Leverage AI tools to get personalized recommendations for improving your site."
          >
-            <div class="relative h-[300px] max-h-120 overflow-hidden">
+            <div
+               class="relative h-[300px] overflow-hidden sm:h-[500px] lg:h-[300px]"
+            >
                <div
                   class="absolute inset-0 bg-[url('https://framerusercontent.com/images/c0EZxtMucSR6UOSZk2TBnWsqr4.svg')] opacity-3"
                >
@@ -161,7 +210,7 @@ import { BiUpArrowAlt } from 'react-icons/bi'
                </div>
 
                <div
-                  class="absolute top-1/2 left-1/2 flex w-full max-w-[70%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg"
+                  class="absolute top-1/2 left-1/2 flex w-full max-w-[70%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg sm:max-w-[45%] lg:max-w-[80%]"
                   style="transform: translate(-50%, -50%);"
                >
                   <div class="flex justify-center gap-2">
@@ -179,13 +228,15 @@ import { BiUpArrowAlt } from 'react-icons/bi'
             </div>
          </CardSolution>
       </div>
-      <div class="row-start-2">
+      <div class="xl:row-start-2">
          <!-- SOLUTION 4 -->
          <CardSolution
             title="Gather Instant User Insights"
             description="Collect and analyze user feedback directly on your site with built-in tools."
          >
-            <div class="relative h-[300px] max-h-120 overflow-hidden">
+            <div
+               class="relative h-[300px] overflow-hidden sm:h-[500px] lg:h-[300px]"
+            >
                <div
                   class="absolute inset-0 bg-[url('https://framerusercontent.com/images/c0EZxtMucSR6UOSZk2TBnWsqr4.svg')] opacity-3"
                >
@@ -195,7 +246,7 @@ import { BiUpArrowAlt } from 'react-icons/bi'
                >
                </div>
                <div
-                  class="absolute top-1/2 left-1/2 flex w-full max-w-[70%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg"
+                  class="absolute top-1/2 left-1/2 flex w-full max-w-[70%] flex-col gap-2 rounded-2xl bg-white p-5 shadow-lg sm:max-w-[45%] lg:max-w-[80%]"
                   style="transform: translate(-50%, -50%);"
                >
                   <div class="flex gap-2">

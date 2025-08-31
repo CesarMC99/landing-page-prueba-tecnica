@@ -22,6 +22,10 @@
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 path {
   stroke-dasharray: 700; /* largo aproximado del path */
   stroke-dashoffset: 700;

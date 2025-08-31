@@ -4,19 +4,23 @@ import GlareHover from '../externo/GlareHover'
 
 <section class="flex flex-col items-center gap-10">
    <div
-      class="flex w-full flex-col items-center gap-15 rounded-4xl bg-blue-700 py-20 shadow-lg shadow-blue-600/60"
+      class="flex w-full flex-col items-center gap-15 rounded-4xl bg-blue-700/90 py-20 shadow-lg shadow-blue-600/60"
    >
-      <div class="mx-auto w-full max-w-4xl space-y-8 text-center text-white">
-         <h1 class="mx-auto max-w-2xl text-5xl font-semibold">
+      <div
+         class="mx-auto w-full max-w-4xl space-y-8 px-10 text-center text-white sm:px-15"
+      >
+         <h1
+            class="mx-auto max-w-lg text-3xl font-semibold lg:max-w-2xl lg:px-20 lg:text-4xl xl:px-10 xl:text-5xl"
+         >
             Start Building Your SaaS Success Today
          </h1>
-         <p class="text-2xl">
+         <p class="text-lg sm:px-20 lg:text-xl xl:text-2xl">
             Take your SaaS from zero to hero with our flexible and
             conversion-focused template.
          </p>
       </div>
       <GlareHover
-         className=`rounded-full border-none  px-5 py-3 text-lg font-medium  shadow-sm shadow-blue-600/60 bg-white w-fit`
+         className=`rounded-full border-none  px-5 py-3 xl:text-lg font-medium  shadow-sm shadow-blue-600/60 bg-white w-fit text-base`
          client:load
          glareColor="#fff"
          glareOpacity={0.3}

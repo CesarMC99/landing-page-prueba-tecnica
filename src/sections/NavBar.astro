@@ -1,53 +1,58 @@
 ---
 import GlareHover from '../externo/GlareHover'
+import { FaBars } from 'react-icons/fa6'
 
 const links = [
    {
       id: 1,
       name: 'About',
+      href: '#about',
    },
    {
       id: 2,
       name: 'Solution',
+      href: '#solution',
    },
    {
       id: 3,
       name: 'Pricing',
+      href: '#pricing',
    },
 ]
 ---
 
 <!-- NavBar -->
 <section
-   class="fixed top-3 left-1/2 z-10 w-[60%] -translate-x-1/2 rounded-full bg-white text-lg shadow-md"
+   class="fixed left-1/2 z-10 w-full -translate-x-1/2 bg-white text-lg shadow-md lg:top-3 lg:w-[80%] lg:rounded-full xl:w-[40%]"
 >
-   <div class="mx-auto px-6">
+   <div class="mx-auto hidden px-6 sm:px-5 sm:py-2 lg:block lg:px-6 lg:py-0">
       <nav class="flex items-center justify-between py-3">
          <!-- Logo -->
-         <a href="/">
+         <a href="#">
             <img
                src="https://framerusercontent.com/images/s14VRkoMK6rHFxoMlYHbGCH53A.png?scale-down-to=512"
                alt="Logo"
-               width="145"
-               height=""
+               class="h-7 sm:h-8 lg:w-[145]"
             />
          </a>
 
          <!-- Links -->
-         <ul class="flex gap-8">
-            {
-               links.map((link) => (
-                  <li class="font-medium">
-                     <a
-                        href="#"
-                        class="hover:text-gray-700"
-                     >
-                        {link.name}
-                     </a>
-                  </li>
-               ))
-            }
-         </ul>
+         <div class="hidden lg:flex">
+            <ul class="flex gap-8">
+               {
+                  links.map((link) => (
+                     <li class="font-medium">
+                        <a
+                           href={link.href}
+                           class="nav-link hover:text-gray-700"
+                        >
+                           {link.name}
+                        </a>
+                     </li>
+                  ))
+               }
+            </ul>
+         </div>
 
          <!-- Botón -->
          <GlareHover
@@ -61,4 +66,172 @@ const links = [
          </GlareHover>
       </nav>
    </div>
+   <!-- Responsive -->
+   <div class="mx-auto px-6 sm:px-5 sm:py-2 lg:hidden">
+      <nav class="flex flex-col">
+         <!-- Header (logo + toggle) -->
+         <div
+            class="relative z-50 flex items-center justify-between bg-white py-3"
+         >
+            <a href="#">
+               <img
+                  src="https://framerusercontent.com/images/s14VRkoMK6rHFxoMlYHbGCH53A.png?scale-down-to=512"
+                  alt="Logo"
+                  class="h-7 sm:h-8 lg:w-[145]"
+               />
+            </a>
+
+            <!-- Toggle -->
+            <div
+               id="menu-toggle"
+               class="cursor-pointer text-2xl"
+            >
+               <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  class="h-7 w-7"
+               >
+                  <path
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     stroke-width="2"
+                     d="M4 6h16M4 12h16M4 18h16"
+                  ></path>
+               </svg>
+            </div>
+         </div>
+
+         <!-- Menú desplegable -->
+         <div
+            id="menu-content"
+            class="fixed top-[50px] right-0 left-0 z-40 hidden h-[calc(100vh-50px)] flex-col bg-white px-6"
+         >
+            <ul class="flex flex-1 flex-col justify-center gap-6">
+               {
+                  links.map((link) => (
+                     <li class="font-medium">
+                        <a
+                           href={link.href}
+                           class="nav-link text-2xl hover:text-gray-700"
+                        >
+                           {link.name}
+                        </a>
+                     </li>
+                  ))
+               }
+            </ul>
+
+            <!-- Botón al fondo -->
+            <button
+               class="mb-6 rounded-full bg-blue-600 px-5 py-2 font-medium text-white shadow-sm shadow-blue-600/60"
+            >
+               Buy Template
+            </button>
+         </div>
+      </nav>
+   </div>
 </section>
+
+<script>
+   const OFFSET = 100
+
+   document.querySelectorAll('.nav-link').forEach((link) => {
+      link.addEventListener('click', (e) => {
+         e.preventDefault()
+         const targetId = link.getAttribute('href')?.substring(1) // quita el #
+         const targetEl = document.getElementById(targetId)
+
+         if (targetEl) {
+            const elementPosition =
+               targetEl.getBoundingClientRect().top + window.scrollY
+            const offsetPosition = elementPosition - OFFSET
+
+            window.scrollTo({
+               top: offsetPosition,
+               behavior: 'smooth',
+            })
+         }
+      })
+   })
+
+   // const toggleBtn = document.getElementById('menu-toggle')
+   // const menuContent = document.getElementById('menu-content')
+
+   // console.log(menuContent)
+
+   // toggleBtn.addEventListener('click', () => {
+   //    menuContent.classList.toggle('hidden')
+   //    menuContent.classList.toggle('flex')
+   // })
+
+   const toggle = document.getElementById('menu-toggle')
+   const menu = document.getElementById('menu-content')
+
+   let open = false
+
+   toggle?.addEventListener('click', () => {
+      open = !open
+      if (open) {
+         menu.classList.remove('hidden')
+         menu.classList.add('flex')
+      } else {
+         menu.classList.remove('flex')
+         menu.classList.add('hidden')
+      }
+   })
+</script>
+
+<!-- Responsive -->
+<!-- <div class="mx-auto max-h-screen px-6 sm:px-5 sm:py-2 lg:hidden">
+   <nav class="flex h-full flex-col">
+
+      <div class="flex items-center justify-between py-3">
+         <a href="#">
+            <img
+               src="https://framerusercontent.com/images/s14VRkoMK6rHFxoMlYHbGCH53A.png?scale-down-to=512"
+               alt="Logo"
+               class="h-7 sm:h-8 lg:w-[145]"
+            />
+         </a>
+
+         <div
+            class="text-2xl"
+            id="menu-toggle"
+         >
+            <FaBars />
+         </div>
+      </div>
+
+      <div
+         class="flex flex-1 flex-col justify-between"
+         id="menu-content"
+      >
+         <ul class="flex flex-1 grow flex-col justify-center gap-3">
+            {
+               links.map((link) => (
+                  <li class="font-medium">
+                     <a
+                        href={link.href}
+                        class="nav-link text-2xl hover:text-gray-700"
+                     >
+                        {link.name}
+                     </a>
+                  </li>
+               ))
+            }
+         </ul>
+
+
+<GlareHover
+   className="rounded-full border-none bg-blue-600 px-5 py-2 font-medium text-white shadow-sm shadow-blue-600/60"
+   client:load
+   glareColor="#fff"
+   glareOpacity={0.3}
+   glareAngle={90}
+>
+   Buy Template
+</GlareHover>
+
+-->

@@ -17,7 +17,7 @@ console.log(isPro)
 ---
 
 <div
-   class=`flex flex-col gap-10 rounded-2xl p-8 shadow-lg ${isPro ? "bg-white" : "bg-blue-600 text-white"}`
+   class=`flex flex-col gap-10 rounded-2xl p-8 shadow-lg ${isPro ? "bg-white" : "bg-blue-600 text-white"} w-full`
 >
    <div>
       <h2 class="text-2xl font-medium">{title}</h2>
@@ -59,7 +59,7 @@ console.log(isPro)
       </div>
    </div>
    <GlareHover
-      className=`rounded-full border-none  px-5 py-4 text-lg font-medium  shadow-sm shadow-blue-600/60 ${isPro ? "bg-blue-600 text-white" : "bg-white text-black"}`
+      className=`rounded-full border-none px-5 py-4 text-sm xl:text-lg font-medium  shadow-sm shadow-blue-600/60 ${isPro ? "bg-blue-600 text-white" : "bg-white text-black"}`
       client:load
       glareColor="#fff"
       glareOpacity={0.3}

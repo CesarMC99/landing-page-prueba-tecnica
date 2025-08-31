@@ -4,9 +4,11 @@ import AccordionComp from '../externo/Accordion'
 
 <section class="flex flex-col gap-10">
    <div class="flex flex-col items-center justify-center gap-3">
-      <h1 class="text-5xl font-semibold">FAQ</h1>
+      <h1 class="text-center text-3xl font-semibold xl:text-5xl">FAQ</h1>
    </div>
-   <div class="mx-auto w-[70%] rounded-2xl bg-gray-100 p-2">
+   <div
+      class="mx-auto rounded-2xl bg-gray-100 py-2 sm:w-full lg:w-[90%] xl:w-[70%]"
+   >
       <AccordionComp client:load />
    </div>
 </section>

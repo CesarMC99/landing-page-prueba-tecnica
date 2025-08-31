@@ -3,11 +3,11 @@
 ---
 
 <section
-   class="mx-auto flex w-[90%] flex-col items-center gap-10 overflow-hidden rounded-4xl bg-white"
+   class="mx-auto flex w-full flex-col items-center gap-5 overflow-hidden rounded-4xl bg-white xl:w-[90%] xl:gap-10"
 >
    <div class="relative flex w-full justify-center overflow-hidden">
       <div
-         class="absolute inset-0 scale-50 bg-[url('https://framerusercontent.com/images/VfkEna8iRjS9ZbXeCG1MRu3r0w.svg')] opacity-10"
+         class="absolute inset-0 scale-60 bg-[url('https://framerusercontent.com/images/VfkEna8iRjS9ZbXeCG1MRu3r0w.svg')] bg-repeat opacity-10 xl:scale-50"
       >
       </div>
       <div
@@ -17,18 +17,20 @@
 
       <!-- Degradado azul en la parte inferior -->
       <div
-         class="pointer-events-none absolute bottom-0 left-1/2 h-[300px] w-[110%] -translate-x-1/2 rounded-t-full bg-[linear-gradient(to_top,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_30%)]"
+         class="pointer-events-none absolute bottom-0 left-1/2 h-[300px] w-[110%] -translate-x-1/2 rounded-t-full bg-[linear-gradient(to_top,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_80%)]"
       >
       </div>
 
       <h1
-         class="w-full scale-118 truncate text-center text-[180px] leading-none font-bold"
+         class="w-full scale-138 truncate py-10 text-center text-5xl leading-none font-bold sm:scale-173 sm:py-8 sm:text-7xl lg:py-10 lg:text-8xl xl:scale-118 xl:text-[180px]"
       >
          SAASWIFTIE
       </h1>
    </div>
 
-   <div class="flex w-full items-center justify-between px-16">
+   <div
+      class="flex w-full flex-col justify-between gap-6 px-4 lg:flex-row lg:items-center lg:px-16"
+   >
       <div class="space-y-2">
          <img
             src="https://framerusercontent.com/images/s14VRkoMK6rHFxoMlYHbGCH53A.png?scale-down-to=512"
@@ -67,18 +69,18 @@
    >
       <div class="flex gap-8">
          <a
-            href=""
-            class="cursor-pointer"
+            href="#about"
+            class="nav-link cursor-pointer"
             >About</a
          >
          <a
-            href=""
-            class="cursor-pointer"
+            href="#solution"
+            class="nav-link cursor-pointer"
             >Solution</a
          >
          <a
-            href=""
-            class="cursor-pointer"
+            href="#pricing"
+            class="nav-link cursor-pointer"
             >Pricing</a
          >
       </div>
